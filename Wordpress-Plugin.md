@@ -1,5 +1,0 @@
-1. Das Plugin legt bei Installation in Wordpress eine neue DB Tabelle an in der Wordpress DB:   <ACCESSCODE> | <VERKAUFSSTATUSTEXT>
-2. Das Plugin erweitert die Wordpress REST API um einen simplen PUT oder POST (HTTPS!), der noch ein Token als Authentifizierungsheader mitfuehrt, und einen ACCESSCODE samt VERKAUFSSTATUSTEXT liefert. Dies wird in der besagten Tabelle eingefuegt oder ueberschrieben.
-3. Das Plugin registriert einen Wordpress Shortcode z.B. [brmobilvkstatus], der dann auf beliebigen Wordpress Seiten im Seitentext eingefuegt werden kann. Dort wird dann für den browsenden User das Verkaufsformular auf der Seite angezeigt.
-4. Das Verkaufsformular bietet dem User Eingabe fuer den ACCESSCODE, dazu evtl ein Captcha gegen DDOS oder dumme Rechenaufgaben (diskutieren). User gibt ACCESSCODE ein und SUBMIT BUTTON. Dann zeigt das Formular den gespeicherten VERKAUFSSTATUSTEXT an oder "BISHER LEIDER NIX VERKAUFT".
-5. Das Plugin hat einen Admin Unterbereich im WP Admin, wo man das Token eingibt, die DB resetten kann (REALLY?!), die REST API Erweiterung abschalten kann, und vielleicht noch Einstellungen definieren kann.
