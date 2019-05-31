@@ -25,7 +25,7 @@
 
 # Artikel
 * ID
-* Status
+* Status [Verfügbar, Verkauft, Gelöscht, Gestohlen, Abgeholt]
 
 * Rahmennummer
 * Farbe
@@ -49,3 +49,29 @@
 * Nummer
 
 * Timestamp
+
+# Stornos
+* ID
+* BasarID
+* VerkaufID
+* ArtikelID
+* Nummer
+
+* Timestamp
+
+# Abrechnungen
+* ID
+* BasarID
+* Nummer
+
+# ArtikelAnnahme
+* ArtikelID
+* AnnahmeID
+
+# ArtikelVerkauf
+* ArtikelID
+* VerkaufID
+
+# AbrechnungAnnahme
+* AbrechnungID
+* AnnahmeID
