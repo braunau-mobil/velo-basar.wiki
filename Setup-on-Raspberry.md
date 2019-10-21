@@ -1,4 +1,7 @@
-## Postgres
+## Raspberry setup
+All the commands have to be executed on the Raspberry (for example via ssh)
+
+### Postgres
 
 1. Install with:
 
@@ -13,7 +16,7 @@ postgresql-client-common -y`
 
 `createuser pi -P --interactive`
 
-## .NET Core
+### .NET Core
 
 1. Download the dotnet core runtime for ARM32 - [link](https://dotnet.microsoft.com/download/dotnet-core/2.2)
 
@@ -34,3 +37,23 @@ postgresql-client-common -y`
 5. Test if it worked
 
 `dotnet --info`
+
+## velo-basar bulid & deployment
+All commands have to be executed on a development machine with installed .NET Core SDK.
+
+1. Build
+
+`cd <repository root>`
+`dotnet clean`
+`dotnet restore`
+`dotnet build`
+`dotnet publish . -r linux-arm`
+
+2. Deploy to Raspberry
+
+`scp -r ./src/BraunauMobil.VeloBasar/bin/Debug/netcoreapp2.2/linux-arm/publish/* <user>@<host>:<target_directory_on_rapsberry>`
+
+## Run
+Back on the Raspberry change into the target_directory_on_rapsberry and execute the following command to launch the application. The --urls parameter is that the application can also be called via other URLs than localhost.
+
+`dotnet ./BraunauMobil.VeloBasar.dll --urls http://*:5000`
