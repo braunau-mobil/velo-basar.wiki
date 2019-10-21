@@ -1,7 +1,7 @@
 ## Raspberry setup
 All the commands have to be executed on the Raspberry (for example via ssh)
 
-### Postgres
+### PostgreSQL
 
 1. Install with:
 
