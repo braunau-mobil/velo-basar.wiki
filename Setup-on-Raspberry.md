@@ -20,7 +20,7 @@ postgresql-client-common -y`
 
 1. Download the dotnet core runtime for ARM32 - [link](https://dotnet.microsoft.com/download/dotnet-core/2.2)
 
-`url -o <URL>`
+`curl -o <URL>`
 
 2. Create installation directory for .NET Core
 
