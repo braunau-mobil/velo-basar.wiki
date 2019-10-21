@@ -43,7 +43,7 @@ All commands have to be executed on a development machine with installed .NET Co
 
 1. Build
 
-`cd <repository root>
+`cd <repository root>`
 
 `dotnet clean`
 
