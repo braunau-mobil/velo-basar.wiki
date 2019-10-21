@@ -46,6 +46,7 @@ All commands have to be executed on a development machine with installed .NET Co
 `cd <repository root>
 
 `dotnet clean
+
 dotnet restore`
 `dotnet build`
 `dotnet publish . -r linux-arm`
