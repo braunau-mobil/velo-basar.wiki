@@ -14,7 +14,7 @@ If not check please out:
 5. After the Login you have access to the admin configuration
 
 ## New Project Version
-Currently the project is under development and thus the database can chane from time to time. So the best practice if you want to test a new version would be to drop the database and make a new initial setup. NOTE: All the data you eneterd so far will be deleted.
+Currently the project is under development and thus the database can change from time to time. So the best practice if you want to test a new version would be to drop the database and make a new initial setup. NOTE: All the data you eneterd so far will be deleted.
 
 To drop the database perform the following steps:
 1. Open the repository directory in windows explorer
