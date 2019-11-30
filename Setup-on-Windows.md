@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* Cloned source code (for example see [Setup GitHub Desktop](https://github.com/braunau-mobil/velo-basar/wiki/Setup-GitHub-Desktop/_edit) for how to clone it with GitHub Desktop)
+* Cloned source code (for example see [[GitHub Desktop]] for how to clone it with GitHub Desktop)
 * .NET Core 2.2 SDK 2.2.207
 * PostgreSQL Server 12
 
