@@ -10,7 +10,7 @@ If not check please out:
 1. Enter an E-Mail Address of your choice. NOTE: Currently no E-Mails are sent to this E-Mail Address it just serves as a username. So you could enter a fake address. The only thing is that you should remember it 😉
 2. Hit Start
 3. Now the database and all neccesary stuff is created
-4. Now you have to login. NOTE: Currently the password is harcodede to "root".
+4. Now you have to login. NOTE: Currently the password is harcoded to "root".
 5. After the Login you have access to the admin configuration
 
 ## New Project Version
