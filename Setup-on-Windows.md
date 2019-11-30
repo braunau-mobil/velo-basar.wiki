@@ -4,7 +4,7 @@
 * "ASP.NET Core Runtime 2.2.8"
 
 ### Installing "ASP.NET Core Runtime 2.2.8"
-1. Download the "ASP.NET Core Runtime 2.2.8" from (https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-aspnetcore-2.2.8-windows-x64-installer)
+1. Download the "ASP.NET Core Runtime 2.2.8 - Hosting Bundle" from [here](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-aspnetcore-2.2.8-windows-hosting-bundle-installer)
 2. Run & Install the Download
 
 ## Run
