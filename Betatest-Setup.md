@@ -22,3 +22,5 @@ To drop the database perform the following steps:
 3. Run "runLocalReleaseWithDevTools.bat"
 4. Go to the project URL in your browser
 5. On the left menu there now should be a menu "Dev"
+6. Click on "Drop Database"
+7. Click the OK button on the right top to delete all data and start from scratch
