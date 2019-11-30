@@ -1,6 +1,6 @@
 ## Prerequisites
 
-* Cloned source code
+* Cloned source code (for example see [Setup GitHub Desktop](https://github.com/braunau-mobil/velo-basar/wiki/Setup-GitHub-Desktop/_edit) for how to clone it with GitHub Desktop)
 * "ASP.NET Core Runtime 2.2.8"
 
 ### Installing "ASP.NET Core Runtime 2.2.8"
