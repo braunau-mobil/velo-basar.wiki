@@ -1,12 +1,12 @@
 ## Prerequisites
-You should have at least the project running and the "Ersteinrichtung" should appear:
+You should have at least the project running and the "Einrichtung" should appear:
 ![firefox_Qv5qjletxK](https://user-images.githubusercontent.com/11078891/69906317-0663ac00-13c2-11ea-9943-60606549bdbb.png)
 
 If not check please out:
 * [[Setup on Raspberry]]
 * [[Setup on Windows]]
 
-## Initial Setup - Ersteinrichtung
+## Initial Setup - Einrichtung
 1. Enter an E-Mail Address of your choice. NOTE: Currently no E-Mails are sent to this E-Mail Address it just servers as a username. So you could enter a fake address. The only thing is that you should remember it 😉
 2. Hit Start
 3. Now the database an all neccesary stuff is created
