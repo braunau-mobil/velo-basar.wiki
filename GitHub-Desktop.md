@@ -1,3 +1,4 @@
+## Installation & Initial Clone
 1. Download GitHub Desktop from (https://desktop.github.com)
 
 2. Run the Download
@@ -15,3 +16,12 @@
 11. When it is done click on "Current Branch" at the top and choose the branch "origin/beta"
 ![GitHubDesktop_saC8knX3x8](https://user-images.githubusercontent.com/11078891/69903865-8fb5b700-139f-11ea-892a-392164b0f2ca.png)
 12. That's it
+
+## Retrieve the newest project version
+1. Open the "GitHub Desktop" application
+2. Either the application checks for new code itself, or you have to hit "Fetch origin"
+![GitHubDesktop_d00sG57Efi](https://user-images.githubusercontent.com/11078891/69906277-5ee67980-13c1-11ea-916e-d48079f9ab3c.png)
+3. After that and if there is a new version of the project, you have to "Pull origin" to get it
+![GitHubDesktop_NpmDNUQgAY](https://user-images.githubusercontent.com/11078891/69906294-a0772480-13c1-11ea-8af8-1227a4dca8b6.png)
+
+4. Thats it nothing to do here
