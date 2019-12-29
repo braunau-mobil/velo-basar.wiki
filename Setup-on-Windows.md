@@ -1,11 +1,11 @@
 ## Prerequisites
 
 * Cloned source code (for example see [[GitHub Desktop]] for how to clone it with GitHub Desktop)
-* .NET Core 2.2 SDK 2.2.207
+* .NET Core 2.2 SDK 3.1.100
 * PostgreSQL Server 12
 
-### Installing .NET Core 2.2 SDK 2.2.207
-1. Download the installer from [here](https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-2.2.207-windows-x64-installer)
+### Installing .NET Core 3.1 SDK 3.1.100
+1. Download the installer from [here](https://dotnet.microsoft.com/download/dotnet-core/thank-you/sdk-3.1.100-windows-x64-installer)
 2. Run installer
 3. Wait for installation to finish
 
