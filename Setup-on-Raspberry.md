@@ -18,7 +18,7 @@ postgresql-client-common -y`
 
 ### .NET Core
 
-1. Download the dotnet core runtime for ARM32 - [link](https://dotnet.microsoft.com/download/dotnet-core/2.2)
+1. Download the dotnet core runtime for ARM32 - [link](https://dotnet.microsoft.com/download/dotnet-core/3.1)
 
 `curl -o <URL>`
 
@@ -28,7 +28,7 @@ postgresql-client-common -y`
 
 3. Copy the runtime files to installation directory
 
-`sudo tar -zxf ./aspnetcore-runtime-2.2.7-linux-arm.tar.gz -C /opt/dotnet`
+`sudo tar -zxf ./aspnetcore-runtime-3.1.0-linux-arm.tar.gz -C /opt/dotnet`
 
 4. Create a symlink in the bin for the dotnet command
 
@@ -55,7 +55,7 @@ All commands have to be executed on a development machine with installed .NET Co
 
 2. Deploy to Raspberry
 
-`scp -r ./src/BraunauMobil.VeloBasar/bin/Debug/netcoreapp2.2/linux-arm/publish/* <user>@<host>:<target_directory_on_rapsberry>`
+`scp -r ./src/BraunauMobil.VeloBasar/bin/Debug/netcoreapp3.1/linux-arm/publish/* <user>@<host>:<target_directory_on_rapsberry>`
 
 ## Run
 Back on the Raspberry change into the target_directory_on_rapsberry and execute the following command to launch the application. The --urls parameter is that the application can also be called via other URLs than localhost.
