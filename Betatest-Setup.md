@@ -19,8 +19,8 @@ Currently the project is under development and thus the database can change from
 To drop the database perform the following steps:
 1. Open the repository directory in windows explorer
 2. Go to the scripts directory
-3. Run "runLocalReleaseWithDevTools.bat"
+3. Run "runLocalDevelopment.bat"
 4. Go to the project URL in your browser
-5. On the left menu there now should be a menu "Dev"
+5. On the left menu there should be a menu "Dev"
 6. Click on "Drop Database"
 7. Click the OK button on the right top to delete all data and start from scratch
