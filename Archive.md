@@ -1,0 +1,1 @@
+Old wiki pages are parked here
