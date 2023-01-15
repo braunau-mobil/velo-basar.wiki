@@ -1,3 +1,5 @@
+**THIS PAGE IS OUTDATED**
+
 ## Prerequisites
 You should have at least the project running and the "Einrichtung" should appear:
 ![firefox_Qv5qjletxK](https://user-images.githubusercontent.com/11078891/69906317-0663ac00-13c2-11ea-9943-60606549bdbb.png)
